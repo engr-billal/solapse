@@ -2,6 +2,10 @@ import Header from './components/Header'
 import PriceDetails from './components/PriceDetails'
 import Footer from './components/Footer'
 import ItemsDetails from './components/ItemsDetails'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 function App() {
 	return (
@@ -14,4 +18,4 @@ function App() {
 	)
 }
 
-export default App
+export default App;
